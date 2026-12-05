@@ -17,9 +17,9 @@ I originally built this machine in 2019 as a Hackintosh music workstation to run
 | Cooler | Noctua NH-D15 |
 | RAM | 64 GB, Corsair Vengeance, dual-channel |
 | GPU (new) | MSI GeForce RTX 4060 Ti Ventus 3X 16G OC (16 GB VRAM) |
-| GPU (old, coming out) | XFX Radeon |
+| GPU (old, coming out) | XFX RX 5700 DD Ultra 8 GB (2019) |
 | Power supply | EVGA 750 GQ, 750 W 80+ Gold, modular |
-| Storage | 4x Samsung 860 EVO 500 GB SATA SSDs, plus a Seagate BarraCuda Q5 500 GB NVMe planned as the boot drive |
+| Storage | 6x Samsung EVO SATA SSDs, plus a Seagate BarraCuda Q5 500 GB NVMe planned as the boot drive |
 | Case | ATX mid-tower |
 
 The only new part is the GPU. I picked the 4060 Ti 16 GB over an RTX 4070 because VRAM matters more than raw speed for running larger models locally.
@@ -39,7 +39,7 @@ The only new part is the GPU. I picked the 4060 Ti 16 GB over an RTX 4070 becaus
 
 ## Build log
 
-- [ ] Remove the old XFX card and run on the CPU's integrated graphics
+- [ ] Remove the old RX 5700 and run on the CPU's integrated graphics
 - [ ] Install the NVMe boot drive (check which SATA ports it disables)
 - [ ] Install Ubuntu 24.04 LTS
 - [ ] Install Ollama and benchmark models on the CPU only
